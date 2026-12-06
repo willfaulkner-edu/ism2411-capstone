@@ -6,3 +6,6 @@
 1. Make sure Python 3, `pandas`, and `matplotlib` are installed:
    ```bash
    pip install pandas matplotlib
+2. Run the capstone script from the project folder:
+   ```bash
+   python capstone_williamFaulkner.py
