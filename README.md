@@ -1,6 +1,6 @@
 # ISM2411 Capstone - Accounts Payable Analysis
 
-[![Capstone video](https://img.youtube.com/vi/59HxNO26Sbw/0.jpg)](https://www.youtube.com/watch?v=59HxNO26Sbw)
+[![Capstone video](https://img.youtube.com/vi/l12q2SsRVwE/0.jpg)](https://www.youtube.com/watch?v=l12q2SsRVwE)
 
 ## How to run it
 1. Make sure Python 3, `pandas`, and `matplotlib` are installed:
